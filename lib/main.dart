@@ -10,6 +10,11 @@ class BrithdayCard
   Widget build(BuildContext context) {
     return MaterialApp(
       home: Scaffold(
+        appBar: AppBar(
+          backgroundColor: Color(
+            0xffD2BCD5,
+          ),
+        ),
         backgroundColor:
             const Color.fromARGB(
               255,
@@ -17,11 +22,9 @@ class BrithdayCard
               197,
               209,
             ),
-        body: Center(
-          child: Image(
-            image: AssetImage(
-              'images/Brithday_Card.png',
-            ),
+        body: Image(
+          image: AssetImage(
+            'images/Brithday_Card.png',
           ),
         ),
       ),
